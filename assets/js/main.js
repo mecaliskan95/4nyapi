@@ -1,24 +1,32 @@
 const translations = {
     tr: {
-        "hero-title": "DÖRT DÖRTLÜK KALİTE<br>DÖRT DÖRTLÜK GÜVEN",
-        "hero-intro": "4N Yapı olarak, konut, ticari ve sanayi yapılarında kaliteyi, mühendisliği ve estetiği bir araya getiriyoruz. Ankara merkezli firmamızla, güvenilir ve modern yaşam alanları inşa ediyor, geleceğe sağlam adımlar atıyoruz.",
-        "hero-projects": "Projelerimizi İnceleyin",
-        "hero-contact": "İletişime Geçin",
-        "nav-kurumsal": "KURUMSAL",
-        "nav-projeler": "PROJELERİMİZ",
+        "hero-section-label": "Ana sayfa tanıtım bölümü",
+        "hero-eyebrow": "ANKARA · PROJELENDİRME & UYGULAMA",
+        "hero-title": "Fikirden yapıya,<br><em>özenle.</em>",
+        "hero-intro": "Ankara’da konut, ticari ve endüstriyel projeleri; doğru planlama, nitelikli uygulama ve güvenilir iş birliğiyle hayata geçiriyoruz.",
+        "hero-projects": "Projeleri gör",
+        "hero-contact": "Projenizi konuşalım",
+        "nav-kurumsal": "HAKKIMIZDA",
+        "nav-projeler": "PROJELER",
         "nav-iletisim": "İLETİŞİM",
+        "skip-link": "Ana içeriğe geç",
+        "main-nav-label": "Ana navigasyon",
+        "mobile-nav-label": "Mobil navigasyon",
+        "language-switcher-label": "Dil seçimi",
         "mobile-menu-toggle": "Menüyü aç/kapat",
-        "section-kurumsal": "KURUMSAL",
-        "section-projeler": "PROJELERİMİZ",
-        "section-iletisim": "İLETİŞİM",
-        "about-text": "4N Yapı (Dörten Yapı Sanayi Turizm Ticaret Ltd. Şti.), inşaat sektöründe güvenilirlik, kalite ve mühendislik mükemmelliğini temel alan profesyonel bir anlayışla hizmet vermektedir. Ankara merkezli şirketimiz; konut, ticari alanlar, sanayi tesisleri ve çelik/betonarme yapılar başta olmak üzere geniş bir yelpazede projelendirme ve uygulama hizmeti sunmaktadır. Alanında uzman teknik ekibimiz ve çözüm odaklı yaklaşımımızla, projelerin her aşamasında maksimum verimlilik ve müşteri memnuniyeti hedeflenmektedir.",
-        "vision-title": "VİZYONUMUZ",
-        "vision-text": "Hedefimiz, daima iyi işlere imza atarak alanımızda ilk akla gelen isimlerden biri olmak, sektördeki kalitenin sürekli yükselmesini sağlamaktır. Ayrıca sürekli büyüme ile sağlayacağımız istihdam, ülke ekonomisine katkıda bulunacaktır.",
-        "mission-title": "MİSYONUMUZ",
-        "mission-text": "Güvenilirliğimiz, kalite anlayışımız ve profesyonel yaklaşımımızla sektörde örnek olmak, her projeye aynı özeni yansıtmak asli görevimizdir. Amacımız modern teknolojiyle, uzman ve eğitimli kadrolara yatırım yaparak başarıyı her zaman en üst seviyede tutabilmektir.",
-        "projects-intro": "4N Yapı, kuruluşundan bu yana birçok başarılı projeye imza atmıştır. Konut, iş merkezi ve endüstriyel yapı kategorilerinde uzmanlaşmış ekibimizle; işlevsel, estetik ve yönetmeliklere tam uyumlu yapılar tasarlayıp hayata geçiriyoruz. Referans projelerimiz, mühendislik hassasiyeti ve kullanıcı memnuniyetini bir arada sunan profesyonel çözümlerimizle şekillenmektedir.",
-        "featured-projects": "ÖNE ÇIKAN PROJELERİMİZ",
-        "all-projects": "TÜM PROJELERİMİZ",
+        "mobile-menu-close": "Menüyü kapat",
+        "menu-label": "Menü",
+        "section-kurumsal": "Hakkımızda",
+        "section-projeler": "Projeler",
+        "section-iletisim": "İletişim",
+        "about-text": "4N Yapı, Ankara’da konut, ticari ve endüstriyel yapılar için proje ve uygulama hizmetleri sunar. Her işi <em>ihtiyaca ve sahaya göre</em> ele alır; kaliteyi planlamadan teslimata kadar gözetir.",
+        "approach-planning": "İhtiyaca göre planlama",
+        "approach-planning-text": "Projenin hedeflerini ve saha koşullarını anlayıp, yaklaşımı ihtiyaca göre şekillendiriyoruz.",
+        "approach-delivery": "Özenli uygulama",
+        "approach-delivery-text": "İşlevi, dayanıklılığı ve estetiği gözeterek projeyi sahada dikkatle hayata geçiriyoruz.",
+        "projects-intro": "Ankara’nın farklı noktalarında tamamladığımız işler; konuttan ofise, sağlıktan eğitime uzanan deneyimimizi yansıtıyor. Her yapıyı <em>kendi işlevine ve bulunduğu çevreye</em> göre ele alıyoruz.",
+        "featured-projects": "Seçili projeler",
+        "all-projects": "Tüm projeler",
         "hide-all-projects": "Gizle",
         "project-search-label": "Projelerde ara",
         "project-search-placeholder": "Proje adı veya konum ara...",
@@ -28,18 +36,20 @@ const translations = {
         "industrial-projects": "Sanayi Projeleri",
         "public-projects": "Kamu Projeleri",
         "tourism-projects": "Turizm Projeleri",
-        "contact-intro": "4N Yapı ile projelerinizi güvenle hayata geçirmek için bizimle iletişime geçin. Ankara'nın Çankaya ilçesinde yer alan ofisimiz, telefon veya e-posta aracılığıyla kolayca ulaşabileceğiniz profesyonel bir hizmet noktasıdır. Projeleriniz ve sorularınız için en kısa sürede dönüş sağlamaktayız.",
+        "contact-intro": "Yeni bir yapı ya da dönüşüm projeniz mi var? Kısaca anlatın; ihtiyaçlarınızı birlikte değerlendirelim.",
         "contact-info-title": "İletişim Bilgileri",
         "contact-address": "Adres",
         "contact-phone": "Telefon",
         "contact-email": "E-posta",
         "contact-instagram": "Instagram",
+        "contact-whatsapp": "WhatsApp",
+        "contact-whatsapp-message": "Mesaj Gönder",
         "map-title": "Ofis Konumumuz",
-        "footer-description": "İnşaat ve yapı sektöründe kalite, güvenilirlik ve mühendislik mükemmelliği ile hizmet veren Ankara merkezli firmamız, konut, ticari ve sanayi yapılarında profesyonel çözümler sunmaktadır.",
+        "footer-description": "İyi bir yapı, <em>doğru bir planla</em> başlar. Ankara’da konut, ticari ve endüstriyel projeleri planlamadan uygulamaya taşıyoruz.",
         "footer-registration": "Dörten Yapı Sanayi Turizm Ticaret Ltd. Şti.",
         "footer-quick-links": "Hızlı Bağlantılar",
-        "footer-nav-kurumsal": "Kurumsal",
-        "footer-nav-projeler": "Projelerimiz",
+        "footer-nav-kurumsal": "Hakkımızda",
+        "footer-nav-projeler": "Projeler",
         "footer-nav-iletisim": "İletişim",
         "footer-services-title": "Hizmetlerimiz",
         "footer-service-residential": "Konut Projeleri",
@@ -47,37 +57,47 @@ const translations = {
         "footer-service-industrial": "Sanayi Tesisleri",
         "footer-service-infrastructure": "Altyapı Çözümleri",
         "footer-contact-title": "İletişim Bilgileri",
-        "footer-address": "Büklüm Sk. No: 66/2<br>Kavaklıdere, Çankaya/ANKARA",
+        "footer-address": "Büklüm Sk. No: 66/2, Kavaklıdere, Çankaya/ANKARA",
         "footer-quality-title": "Kalite & Güven",
         "footer-quality-1": "Profesyonel Hizmet",
         "footer-quality-2": "Güvenilir Partner",
         "footer-quality-3": "Uzman Ekip",
-        "footer-copyright": "&copy; 2026 Dörten Yapı - Tüm hakları saklıdır.",
+        "footer-copyright": "© 2026 Dörten Yapı - Tüm hakları saklıdır.",
+        "footer-designer": "Tasarım: Mert Çalışkan",
         "logo-alt": "Dörten Yapı Sanayi Logo",
-        "meta-description": "Dörten Yapı - İnşaat, yapı ve müteahhitlik hizmetleri. Ankara'da profesyonel ve güvenilir yapı çözümleri.",
+        "site-title": "Dörten Yapı | Ankara’da Proje ve Uygulama",
+        "meta-description": "Ankara’da konut, ticari ve endüstriyel yapılar için planlama ve uygulama. Dörten Yapı, her projeyi ihtiyaca ve sahaya göre ele alır.",
         "meta-keywords": "4n Yapı, Dörten Yapı, inşaat, müteahhit, yapı, Ankara, inşaat firması, müteahhitlik",
         "loading-text": "Yükleniyor..."
     },
     en: {
-        "hero-title": "PERFECT QUALITY<br>PERFECT TRUST",
-        "hero-intro": "As 4N Yapı, we bring together quality, engineering and aesthetics in residential, commercial and industrial structures. With our Ankara-based company, we build safe and modern living spaces and take firm steps towards the future.",
-        "hero-projects": "Explore Our Projects",
-        "hero-contact": "Get in Touch",
-        "nav-kurumsal": "CORPORATE",
+        "hero-section-label": "Homepage introduction",
+        "hero-eyebrow": "ANKARA · DESIGN & CONSTRUCTION",
+        "hero-title": "From idea to build,<br><em>with intent.</em>",
+        "hero-intro": "We deliver residential, commercial and industrial projects in Ankara through considered planning, quality construction and trusted collaboration.",
+        "hero-projects": "View projects",
+        "hero-contact": "Start a conversation",
+        "nav-kurumsal": "ABOUT",
         "nav-projeler": "PROJECTS",
         "nav-iletisim": "CONTACT",
+        "skip-link": "Skip to main content",
+        "main-nav-label": "Primary navigation",
+        "mobile-nav-label": "Mobile navigation",
+        "language-switcher-label": "Language selection",
         "mobile-menu-toggle": "Toggle menu",
-        "section-kurumsal": "CORPORATE",
-        "section-projeler": "PROJECTS",
-        "section-iletisim": "CONTACT",
-        "about-text": "4N Yapı (Dörten Yapı Sanayi Turizm Ticaret Ltd. Şti.) operates with an understanding based on reliability, quality and engineering power in the construction sector. Our Ankara-based company provides design and implementation services in many areas, especially housing, commercial areas, industrial facilities and steel/reinforced concrete structures. With our experienced technical team and solution-oriented approach, maximum efficiency and satisfaction are targeted at every stage of the projects.",
-        "vision-title": "VISION",
-        "vision-text": "Our goal is to become one of the first names that come to mind in our field by always signing good works and ensuring the continuous improvement of quality in the sector. In addition, the employment we will provide with continuous growth will contribute to the country's economy.",
-        "mission-title": "MISSION",
-        "mission-text": "Being an example in the sector with our reliability, quality understanding and professional approach, reflecting the same care to every project is our main duty. Our aim is to keep success at the highest level at all times by investing in modern technology and expert and trained staff.",
-        "projects-intro": "4N Yapı has signed many successful projects since its establishment. With our team specialized in residential, business center and industrial building categories, we design and implement functional, aesthetic and fully compliant structures. Our reference projects are shaped by our solutions that combine engineering precision and user satisfaction.",
-        "featured-projects": "FEATURED PROJECTS",
-        "all-projects": "ALL PROJECTS",
+        "mobile-menu-close": "Close menu",
+        "menu-label": "Menu",
+        "section-kurumsal": "About us",
+        "section-projeler": "Projects",
+        "section-iletisim": "Contact",
+        "about-text": "4N Yapı plans and builds residential, commercial and industrial projects in Ankara. Each commission is shaped <em>around its purpose and site</em>, with quality considered from the first plan through delivery.",
+        "approach-planning": "Plan for the brief",
+        "approach-planning-text": "We understand the project goals and site conditions, then shape an approach around what is needed.",
+        "approach-delivery": "Build with care",
+        "approach-delivery-text": "We bring each project to site with close attention to function, durability and design.",
+        "projects-intro": "Our completed work across Ankara reflects experience in homes, offices, healthcare and education. We approach every building in response to its <em>purpose and setting</em>.",
+        "featured-projects": "Selected projects",
+        "all-projects": "All projects",
         "hide-all-projects": "Hide",
         "project-search-label": "Search projects",
         "project-search-placeholder": "Search by project name or location...",
@@ -87,18 +107,20 @@ const translations = {
         "industrial-projects": "Industrial Projects",
         "public-projects": "Public Projects",
         "tourism-projects": "Tourism Projects",
-        "contact-intro": "Contact us to safely bring your projects to life with 4N Yapı. Our office in Çankaya district of Ankara is a professional service point that you can easily reach by phone or email. We provide quick response for your projects and questions.",
+        "contact-intro": "Planning a new build or renovation? Tell us a little about it and we’ll help you consider the next step.",
         "contact-info-title": "Contact Information",
         "contact-address": "Address",
         "contact-phone": "Phone",
         "contact-email": "Email",
         "contact-instagram": "Instagram",
+        "contact-whatsapp": "WhatsApp",
+        "contact-whatsapp-message": "Message us",
         "map-title": "Office Location",
-        "footer-description": "Our Ankara-based company serves in the construction and building sector with quality, reliability and engineering excellence, providing professional solutions in residential, commercial and industrial structures.",
+        "footer-description": "Every good building begins with <em>a considered plan</em>. We carry residential, commercial and industrial projects from planning through construction.",
         "footer-registration": "Dörten Yapı Sanayi Turizm Ticaret Ltd. Şti.",
         "footer-quick-links": "Quick Links",
-        "footer-nav-kurumsal": "Corporate",
-        "footer-nav-projeler": "Our Projects",
+        "footer-nav-kurumsal": "About us",
+        "footer-nav-projeler": "Projects",
         "footer-nav-iletisim": "Contact",
         "footer-services-title": "Our Services",
         "footer-service-residential": "Residential Projects",
@@ -106,16 +128,17 @@ const translations = {
         "footer-service-industrial": "Industrial Facilities",
         "footer-service-infrastructure": "Infrastructure Solutions",
         "footer-contact-title": "Contact Information",
-        "footer-address": "Büklüm St. No: 66/2<br>Kavaklıdere, Çankaya/ANKARA",
+        "footer-address": "Büklüm St. No: 66/2, Kavaklıdere, Çankaya/ANKARA",
         "footer-social-title": "Follow Us",
         "footer-quality-title": "Quality & Trust",
         "footer-quality-1": "Professional Service",
         "footer-quality-2": "Reliable Partner",
         "footer-quality-3": "Expert Team",
-        "footer-copyright": "&copy; 2026 Dörten Yapı - All rights reserved.",
+        "footer-copyright": "© 2026 Dörten Yapı - All rights reserved.",
         "footer-designer": "Design: Mert Çalışkan",
         "logo-alt": "Dörten Yapı Sanayi Logo",
-        "meta-description": "Dörten Yapı - Construction, building and contracting services. Professional and reliable building solutions in Ankara.",
+        "site-title": "Dörten Yapı | Planning & Construction in Ankara",
+        "meta-description": "Planning and construction for residential, commercial and industrial buildings across Ankara. Dörten Yapı shapes every project around its needs and site.",
         "meta-keywords": "4n Construction, Dörten Yapı, construction, contractor, building, Ankara, construction company, contracting",
         "loading-text": "Loading..."
     }
@@ -261,7 +284,6 @@ function initializeSimpleEffects() {
             }, 150);
         });
     });
-    
     // Enhanced project image interactions with lazy loading and zoom
     const projectImages = document.querySelectorAll('.project-image');
     projectImages.forEach(image => {
@@ -403,8 +425,6 @@ function initializeParallax() {
 
 // Enhanced Language Switching with Storage
 function changeLanguage(lang) {
-    console.log('Changing language to:', lang);
-    
     // Update active button state
     document.querySelectorAll('.lang-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.lang === lang);
@@ -413,7 +433,6 @@ function changeLanguage(lang) {
     // Update content with data-translate attributes
     document.querySelectorAll('[data-translate]').forEach(element => {
         const key = element.getAttribute('data-translate');
-        console.log('Translating:', key, 'to', translations[lang] ? translations[lang][key] : 'NOT FOUND');
         if (translations[lang] && translations[lang][key]) {
             if (element.tagName === 'META') {
                 element.setAttribute('content', translations[lang][key]);
@@ -421,7 +440,7 @@ function changeLanguage(lang) {
                 element.setAttribute('aria-label', translations[lang][key]);
             } else if (element.hasAttribute('alt')) {
                 element.setAttribute('alt', translations[lang][key]);
-            } else if (key.includes('title') || key.includes('description') || key.includes('copyright')) {
+            } else if (element.hasAttribute('data-translate-html')) {
                 element.innerHTML = translations[lang][key];
             } else {
                 element.textContent = translations[lang][key];
@@ -930,8 +949,8 @@ class MobileNavigation {
         
         // Handle resize
         window.addEventListener('resize', () => {
-            if (window.innerWidth > 640 && this.isOpen) {
-                this.closeMenu();
+            if (window.innerWidth > 768 && this.isOpen) {
+                this.closeMenu(false);
             }
         });
     }
@@ -949,6 +968,8 @@ class MobileNavigation {
         this.menuToggle.classList.add('active');
         this.menuToggle.setAttribute('aria-expanded', 'true');
         this.mobileNav.classList.add('active');
+        this.mobileNav.removeAttribute('inert');
+        this.mobileNav.setAttribute('aria-hidden', 'false');
         this.mobileOverlay.classList.add('active');
         document.body.style.overflow = 'hidden';
         
@@ -956,13 +977,16 @@ class MobileNavigation {
         this.mobileLinks[0]?.focus();
     }
     
-    closeMenu() {
+    closeMenu(restoreFocus = true) {
         this.isOpen = false;
         this.menuToggle.classList.remove('active');
         this.menuToggle.setAttribute('aria-expanded', 'false');
         this.mobileNav.classList.remove('active');
+        this.mobileNav.setAttribute('aria-hidden', 'true');
+        this.mobileNav.setAttribute('inert', '');
         this.mobileOverlay.classList.remove('active');
         document.body.style.overflow = '';
+        if (restoreFocus) this.menuToggle.focus();
     }
 }
 
@@ -1044,5 +1068,3 @@ document.addEventListener('DOMContentLoaded', function() {
         });
     }
 });
-
-//# sourceMappingURL=main.js.map
